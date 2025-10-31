@@ -1,5 +1,31 @@
 # ScaleGuard - Project Overview
 
+# ScaleGuard Wiki Home
+
+Welcome to the ScaleGuard documentation hub! Use the links below to navigate to key sections:
+
+---
+
+## 📚 Documentation Links
+
+- Product Roadmap
+- MVP Definition
+- [Solution Architecture Overview](https://github.com/hireanupamk/scaleguard/wiki/Solution-Architecture-Overview)
+- Detailed Technical Design
+- Security & Compliance Artefacts
+- [DevOps & Deployment](https://github.com/hireanupamk/scaleguard/wiki/DevOps-&-Deployment)
+- API & Integration Documentation
+- Testing & Quality Assurance
+- Monitoring & Observability
+- Admin & User Documentation
+- AppExchange & Security Review Artefacts
+- Release Notes
+- Retrospectives
+- Test Cases
+- FAQ & Troubleshooting
+- Permissions Documentation
+- Support & Feedback
+
 ## Executive Summary
 
 ScaleGuard is a next-generation Salesforce automation and observability platform designed for large, complex enterprise organizations. It provides a comprehensive solution for managing, monitoring, and optimizing Salesforce automation processes while maintaining enterprise-grade security, performance, and compliance standards.
@@ -43,3 +69,33 @@ ScaleGuard delivers significant value to enterprise Salesforce organizations by:
 3. **Enhancing Reliability**: Automated incident detection and prioritization improve system reliability
 4. **Ensuring Compliance**: Built-in security and audit capabilities meet enterprise requirements
 5. **Accelerating Development**: Metadata-driven approach enables rapid configuration changes
+
+# ScaleGuard Wiki Home
+
+Welcome to the ScaleGuard documentation hub! Use the links below to navigate to key sections:
+
+---
+
+## 📚 Documentation Links
+
+- Product Roadmap
+- MVP Definition
+- [Solution Architecture Overview](https://github.com/hireanupamk/scaleguard/wiki/Solution-Architecture-Overview)
+- Detailed Technical Design
+- Security & Compliance Artefacts
+- [DevOps & Deployment](https://github.com/hireanupamk/scaleguard/wiki/DevOps-&-Deployment)
+- API & Integration Documentation
+- Testing & Quality Assurance
+- Monitoring & Observability
+- Admin & User Documentation
+- AppExchange & Security Review Artefacts
+- Release Notes
+- Retrospectives
+- Test Cases
+- FAQ & Troubleshooting
+- Permissions Documentation
+- Support & Feedback
+
+---
+
+> For a quick start, check out the Product Roadmap and [MVP Definition](https://github.com/hirest edits or add new pages as the project evolves!
